@@ -4,56 +4,67 @@
     "options": [
       {
         "id": "1",
+        "icon": "codex",
         "title": "Codex",
-        "detail": "OpenAI 终端与云端编码 Agent"
+        "detail": "OpenAI Agent"
       },
       {
         "id": "2",
+        "icon": "claude",
         "title": "Claude Code",
-        "detail": "Anthropic 终端原生协作体验"
+        "detail": "Anthropic CLI"
       },
       {
         "id": "3",
-        "title": "Antigravity (AGY)",
-        "detail": "Google Agentic IDE 与多智能体工作台"
+        "icon": "antigravity",
+        "title": "Antigravity",
+        "detail": "Agentic IDE"
       },
       {
         "id": "4",
+        "icon": "cursor",
         "title": "Cursor",
-        "detail": "AI Native 编辑器与流畅补全"
+        "detail": "AI Native 编辑器"
       },
       {
         "id": "5",
+        "icon": "qoder",
         "title": "Qoder",
-        "detail": "阿里 Agentic 编程平台"
+        "detail": "阿里 Agentic"
       },
       {
         "id": "6",
-        "title": "OpenCode",
-        "detail": "开源终端 AI 编程助手"
+        "icon": "deepseek",
+        "title": "DeepSeek",
+        "detail": "开源推理与编码"
       },
       {
         "id": "7",
-        "title": "Pi",
-        "detail": "极简可扩展 Coding Agent"
+        "icon": "opencode",
+        "title": "OpenCode",
+        "detail": "开源终端 Agent"
       },
       {
         "id": "8",
-        "title": "GLM",
-        "detail": "智谱 GLM Coding 生态"
+        "icon": "pi",
+        "title": "Pi",
+        "detail": "极简 Coding Agent"
       },
       {
         "id": "9",
-        "title": "CodeBuddy",
-        "detail": "腾讯 AI 代码助手"
+        "icon": "glm",
+        "title": "GLM",
+        "detail": "智谱 Coding"
       },
       {
         "id": "10",
-        "title": "Kimi",
-        "detail": "月之暗面 Kimi 编程与 CLI"
+        "icon": "codebuddy",
+        "title": "CodeBuddy",
+        "detail": "腾讯 AI 助手"
       },
       {
         "id": "11",
+        "icon": "other",
         "title": "其他工具",
         "detail": "TRAE / Windsurf / Copilot 等"
       }
