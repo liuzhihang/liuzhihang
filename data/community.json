@@ -14,13 +14,48 @@
       },
       {
         "id": "3",
-        "title": "Antigravity",
+        "title": "Antigravity (AGY)",
         "detail": "Google Agentic IDE 与多智能体工作台"
       },
       {
         "id": "4",
         "title": "Cursor",
         "detail": "AI Native 编辑器与流畅补全"
+      },
+      {
+        "id": "5",
+        "title": "Qoder",
+        "detail": "阿里 Agentic 编程平台"
+      },
+      {
+        "id": "6",
+        "title": "OpenCode",
+        "detail": "开源终端 AI 编程助手"
+      },
+      {
+        "id": "7",
+        "title": "Pi",
+        "detail": "极简可扩展 Coding Agent"
+      },
+      {
+        "id": "8",
+        "title": "GLM",
+        "detail": "智谱 GLM Coding 生态"
+      },
+      {
+        "id": "9",
+        "title": "CodeBuddy",
+        "detail": "腾讯 AI 代码助手"
+      },
+      {
+        "id": "10",
+        "title": "Kimi",
+        "detail": "月之暗面 Kimi 编程与 CLI"
+      },
+      {
+        "id": "11",
+        "title": "其他工具",
+        "detail": "TRAE / Windsurf / Copilot 等"
       }
     ],
     "votes": {}
