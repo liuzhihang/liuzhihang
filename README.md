@@ -6,9 +6,9 @@
 </picture>
 
 <p>
-  <a href="https://liuzhihang.com/"><picture><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Website-%E4%B8%AA%E4%BA%BA%E5%8D%9A%E5%AE%A2-0969DA?style=flat&amp;labelColor=EAEEF2&amp;logo=rss&amp;logoColor=1F2328"><img src="https://img.shields.io/badge/Website-%E4%B8%AA%E4%BA%BA%E5%8D%9A%E5%AE%A2-1F6FEB?style=flat&amp;labelColor=24292F&amp;logo=rss&amp;logoColor=E6EDF3" alt="个人博客"></picture></a>
-  <a href="https://x.com/liuzhihangs"><picture><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/X-@liuzhihangs-57606A?style=flat&amp;labelColor=EAEEF2&amp;logo=x&amp;logoColor=1F2328"><img src="https://img.shields.io/badge/X-@liuzhihangs-373E47?style=flat&amp;labelColor=24292F&amp;logo=x&amp;logoColor=E6EDF3" alt="X：@liuzhihangs"></picture></a>
-  <a href="./assets/wechat-qr.png"><picture><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/WeChat-%E5%85%AC%E4%BC%97%E5%8F%B7-57606A?style=flat&amp;labelColor=EAEEF2&amp;logo=wechat&amp;logoColor=1F2328"><img src="https://img.shields.io/badge/WeChat-%E5%85%AC%E4%BC%97%E5%8F%B7-373E47?style=flat&amp;labelColor=24292F&amp;logo=wechat&amp;logoColor=E6EDF3" alt="微信公众号「程序员小航」二维码"></picture></a>
+  <a href="https://liuzhihang.com/"><picture><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Website-%E4%B8%AA%E4%BA%BA%E5%8D%9A%E5%AE%A2-2F81F7?style=flat&amp;labelColor=F6F8FA&amp;logo=rss&amp;logoColor=2F81F7"><img src="https://img.shields.io/badge/Website-%E4%B8%AA%E4%BA%BA%E5%8D%9A%E5%AE%A2-2F81F7?style=flat&amp;labelColor=21262D&amp;logo=rss&amp;logoColor=58A6FF" alt="个人博客"></picture></a>
+  <a href="https://x.com/liuzhihangs"><picture><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/X-@liuzhihangs-1D9BF0?style=flat&amp;labelColor=F6F8FA&amp;logo=x&amp;logoColor=1D9BF0"><img src="https://img.shields.io/badge/X-@liuzhihangs-1D9BF0?style=flat&amp;labelColor=21262D&amp;logo=x&amp;logoColor=58A6FF" alt="X：@liuzhihangs"></picture></a>
+  <a href="./assets/wechat-qr.png"><picture><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/WeChat-%E5%85%AC%E4%BC%97%E5%8F%B7-07C160?style=flat&amp;labelColor=F6F8FA&amp;logo=wechat&amp;logoColor=07C160"><img src="https://img.shields.io/badge/WeChat-%E5%85%AC%E4%BC%97%E5%8F%B7-07C160?style=flat&amp;labelColor=21262D&amp;logo=wechat&amp;logoColor=3FB950" alt="微信公众号「程序员小航」二维码"></picture></a>
 </p>
 
 </div>
@@ -31,9 +31,9 @@ Java 后端开发者、IntelliJ IDEA 插件作者、开源贡献者。
       <a href="https://plugins.jetbrains.com/plugin/15305-doc-view"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/plugin-doc-view-light.svg"><img src="./assets/plugin-doc-view-dark.svg" alt="Doc View：Java 源码生成接口文档" width="100%"></picture></a>
       <p>支持 Spring / Feign / Dubbo，一键预览并导出 Markdown 接口文档。</p>
       <p>
-        <a href="https://plugins.jetbrains.com/plugin/15305-doc-view"><picture><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/jetbrains/plugin/d/15305-doc-view?style=flat&amp;labelColor=EAEEF2&amp;color=0969DA&amp;label=Downloads"><img alt="Downloads" src="https://img.shields.io/jetbrains/plugin/d/15305-doc-view?style=flat&amp;labelColor=24292F&amp;color=1F6FEB&amp;label=Downloads"></picture></a>
-        <a href="https://plugins.jetbrains.com/plugin/15305-doc-view"><picture><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/jetbrains/plugin/v/15305-doc-view?style=flat&amp;labelColor=EAEEF2&amp;color=57606A&amp;label=Ver"><img alt="Version" src="https://img.shields.io/jetbrains/plugin/v/15305-doc-view?style=flat&amp;labelColor=24292F&amp;color=373E47&amp;label=Ver"></picture></a>
-        <a href="https://github.com/liuzhihang/doc-view"><picture><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/github/stars/liuzhihang/doc-view?style=flat&amp;labelColor=EAEEF2&amp;color=57606A&amp;label=%E2%98%85"><img alt="Stars" src="https://img.shields.io/github/stars/liuzhihang/doc-view?style=flat&amp;labelColor=24292F&amp;color=373E47&amp;label=%E2%98%85"></picture></a>
+        <a href="https://plugins.jetbrains.com/plugin/15305-doc-view"><picture><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/jetbrains/plugin/d/15305-doc-view?style=flat&amp;labelColor=F6F8FA&amp;color=2F81F7&amp;label=Downloads"><img alt="Downloads" src="https://img.shields.io/jetbrains/plugin/d/15305-doc-view?style=flat&amp;labelColor=21262D&amp;color=2F81F7&amp;label=Downloads"></picture></a>
+        <a href="https://plugins.jetbrains.com/plugin/15305-doc-view"><picture><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/jetbrains/plugin/v/15305-doc-view?style=flat&amp;labelColor=F6F8FA&amp;color=2DA44E&amp;label=Ver"><img alt="Version" src="https://img.shields.io/jetbrains/plugin/v/15305-doc-view?style=flat&amp;labelColor=21262D&amp;color=238636&amp;label=Ver"></picture></a>
+        <a href="https://github.com/liuzhihang/doc-view"><picture><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/github/stars/liuzhihang/doc-view?style=flat&amp;labelColor=F6F8FA&amp;color=D97706&amp;label=%E2%98%85"><img alt="Stars" src="https://img.shields.io/github/stars/liuzhihang/doc-view?style=flat&amp;labelColor=21262D&amp;color=D29922&amp;label=%E2%98%85"></picture></a>
       </p>
       <p><a href="https://plugins.jetbrains.com/plugin/15305-doc-view">安装插件</a> · <a href="https://github.com/liuzhihang/doc-view">查看源码</a> · <a href="https://github.com/liuzhihang/doc-view/issues/new?template=feature_request.md">提需求</a></p>
     </td>
@@ -41,9 +41,9 @@ Java 后端开发者、IntelliJ IDEA 插件作者、开源贡献者。
       <a href="https://plugins.jetbrains.com/plugin/12384-toolkit"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/plugin-toolkit-light.svg"><img src="./assets/plugin-toolkit-dark.svg" alt="Toolkit：JavaBean 与 JSON 互转、XML 格式化、Base64 和 URL 编解码" width="100%"></picture></a>
       <p>支持 JavaBean 与 JSON 互转、XML 格式化及 Base64 / URL 编解码。</p>
       <p>
-        <a href="https://plugins.jetbrains.com/plugin/12384-toolkit"><picture><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/jetbrains/plugin/d/12384-toolkit?style=flat&amp;labelColor=EAEEF2&amp;color=0969DA&amp;label=Downloads"><img alt="Downloads" src="https://img.shields.io/jetbrains/plugin/d/12384-toolkit?style=flat&amp;labelColor=24292F&amp;color=1F6FEB&amp;label=Downloads"></picture></a>
-        <a href="https://plugins.jetbrains.com/plugin/12384-toolkit"><picture><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/jetbrains/plugin/v/12384-toolkit?style=flat&amp;labelColor=EAEEF2&amp;color=57606A&amp;label=Ver"><img alt="Version" src="https://img.shields.io/jetbrains/plugin/v/12384-toolkit?style=flat&amp;labelColor=24292F&amp;color=373E47&amp;label=Ver"></picture></a>
-        <a href="https://github.com/liuzhihang/toolkit"><picture><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/github/stars/liuzhihang/toolkit?style=flat&amp;labelColor=EAEEF2&amp;color=57606A&amp;label=%E2%98%85"><img alt="Stars" src="https://img.shields.io/github/stars/liuzhihang/toolkit?style=flat&amp;labelColor=24292F&amp;color=373E47&amp;label=%E2%98%85"></picture></a>
+        <a href="https://plugins.jetbrains.com/plugin/12384-toolkit"><picture><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/jetbrains/plugin/d/12384-toolkit?style=flat&amp;labelColor=F6F8FA&amp;color=2F81F7&amp;label=Downloads"><img alt="Downloads" src="https://img.shields.io/jetbrains/plugin/d/12384-toolkit?style=flat&amp;labelColor=21262D&amp;color=2F81F7&amp;label=Downloads"></picture></a>
+        <a href="https://plugins.jetbrains.com/plugin/12384-toolkit"><picture><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/jetbrains/plugin/v/12384-toolkit?style=flat&amp;labelColor=F6F8FA&amp;color=2DA44E&amp;label=Ver"><img alt="Version" src="https://img.shields.io/jetbrains/plugin/v/12384-toolkit?style=flat&amp;labelColor=21262D&amp;color=238636&amp;label=Ver"></picture></a>
+        <a href="https://github.com/liuzhihang/toolkit"><picture><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/github/stars/liuzhihang/toolkit?style=flat&amp;labelColor=F6F8FA&amp;color=D97706&amp;label=%E2%98%85"><img alt="Stars" src="https://img.shields.io/github/stars/liuzhihang/toolkit?style=flat&amp;labelColor=21262D&amp;color=D29922&amp;label=%E2%98%85"></picture></a>
       </p>
       <p><a href="https://plugins.jetbrains.com/plugin/12384-toolkit">安装插件</a> · <a href="https://github.com/liuzhihang/toolkit">查看源码</a> · <a href="https://github.com/liuzhihang/toolkit/issues/new?title=%5B%E5%8A%9F%E8%83%BD%E5%BB%BA%E8%AE%AE%5D%20&amp;body=%23%23%23%20%E5%B8%8C%E6%9C%9B%E5%A2%9E%E5%8A%A0%E4%BB%80%E4%B9%88%E5%8A%9F%E8%83%BD%0A%0A%0A%23%23%23%20%E4%BD%BF%E7%94%A8%E5%9C%BA%E6%99%AF%0A%0A%0A%23%23%23%20%E5%BB%BA%E8%AE%AE%E6%88%96%E5%AE%9E%E7%8E%B0%E6%96%B9%E5%BC%8F%0A%0A">提需求</a></p>
     </td>
@@ -134,14 +134,11 @@ Java 后端开发者、IntelliJ IDEA 插件作者、开源贡献者。
 
 <p>
   更多平台 ·
-  <a href="https://www.yuque.com/liuzhihangs"><picture><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/%E8%AF%AD%E9%9B%80-57606A?style=flat&amp;labelColor=EAEEF2&amp;color=57606A"><img src="https://img.shields.io/badge/%E8%AF%AD%E9%9B%80-373E47?style=flat&amp;labelColor=24292F&amp;color=373E47" alt="语雀"></picture></a>
-  <a href="https://www.zhihu.com/people/liuzhihang"><picture><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/%E7%9F%A5%E4%B9%8E-57606A?style=flat&amp;labelColor=EAEEF2&amp;color=57606A&amp;logo=zhihu&amp;logoColor=0066FF"><img src="https://img.shields.io/badge/%E7%9F%A5%E4%B9%8E-373E47?style=flat&amp;labelColor=24292F&amp;color=373E47&amp;logo=zhihu&amp;logoColor=E6EDF3" alt="知乎"></picture></a>
-  <a href="https://blog.csdn.net/qq_36535538"><picture><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/CSDN-57606A?style=flat&amp;labelColor=EAEEF2&amp;color=57606A"><img src="https://img.shields.io/badge/CSDN-373E47?style=flat&amp;labelColor=24292F&amp;color=373E47" alt="CSDN"></picture></a>
+  <a href="https://www.yuque.com/liuzhihangs"><img src="https://img.shields.io/badge/%E8%AF%AD%E9%9B%80-00B96B?style=flat" alt="语雀"></a>
+  <a href="https://www.zhihu.com/people/liuzhihang"><img src="https://img.shields.io/badge/%E7%9F%A5%E4%B9%8E-0066FF?style=flat&amp;logo=zhihu&amp;logoColor=FFFFFF" alt="知乎"></a>
+  <a href="https://blog.csdn.net/qq_36535538"><img src="https://img.shields.io/badge/CSDN-FC5531?style=flat" alt="CSDN"></a>
 </p>
 
 <p align="right">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://komarev.com/ghpvc/?username=liuzhihang&amp;label=Profile%20Views&amp;color=57606A&amp;style=flat">
-    <img src="https://komarev.com/ghpvc/?username=liuzhihang&amp;label=Profile%20Views&amp;color=373E47&amp;style=flat" alt="GitHub 主页浏览计数">
-  </picture>
+  <img src="https://komarev.com/ghpvc/?username=liuzhihang&amp;label=Profile%20Views&amp;color=2F81F7&amp;style=flat" alt="GitHub 主页浏览计数">
 </p>
