@@ -93,10 +93,10 @@ Java 后端开发者、IntelliJ IDEA 插件作者、开源贡献者。
 
 ## 📊 开发者数据室
 
-<p align="center">
-  <a href="https://github.com/liuzhihang"><picture><source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=liuzhihang&amp;background=F6F8FA&amp;border=D0D7DE&amp;stroke=D0D7DE&amp;ring=0969DA&amp;fire=BF8700&amp;currStreakNum=0969DA&amp;currStreakLabel=0969DA&amp;sideNums=1F2328&amp;sideLabels=59636E&amp;dates=59636E&amp;border_radius=11"><img height="160" src="https://streak-stats.demolab.com/?user=liuzhihang&amp;background=161B22&amp;border=30363D&amp;stroke=30363D&amp;ring=58A6FF&amp;fire=D29922&amp;currStreakNum=58A6FF&amp;currStreakLabel=58A6FF&amp;sideNums=E6EDF3&amp;sideLabels=8B949E&amp;dates=8B949E&amp;border_radius=11" alt="GitHub 总贡献、当前连续贡献和最长连续贡献"></picture></a>
-  <a href="https://leetcode.cn/u/liuzhihang/"><picture><source media="(prefers-color-scheme: light)" srcset="https://leetcard.jacoblin.cool/liuzhihang?site=cn&amp;radius=11&amp;colors=F6F8FA%2CD0D7DE%2C59636E%2C1F2328%2C5A91B9%2C0969DA%2C305F89%2C0969DA"><img height="160" src="https://leetcard.jacoblin.cool/liuzhihang?site=cn&amp;radius=11&amp;colors=161B22,30363D,8B949E,E6EDF3,7DB7EA,58A6FF,3F7AAA,58A6FF" alt="LeetCode 中国站解题统计"></picture></a>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/profile-metrics-light.svg">
+  <img src="./assets/profile-metrics-dark.svg" width="100%" alt="开发者数据室：近一年公开贡献、连续活跃天数、JetBrains 插件累计装机、开源 Stars 与近期活跃仓库">
+</picture>
 
 <details>
 <summary>🏙️ 展开 3D 贡献城市</summary>
@@ -118,6 +118,34 @@ Java 后端开发者、IntelliJ IDEA 插件作者、开源贡献者。
   <img src="./assets/profile-arcade-dark.svg" width="100%" alt="像素吃豆人在 GitHub 公开贡献日历上与螃蟹、鲸鱼、Mino Dot 和小飞船追逐">
 </picture>
 
+## 🧭 互动与留言
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/profile-poll-light.svg">
+  <img src="./assets/profile-poll-dark.svg" width="100%" alt="社区话题实时投票：01 Doc View 新特性、02 OpenSpec 与多 Agent 实战、03 Java 后端实战与踩坑">
+</picture>
+
+<p align="center">
+  <a href="https://github.com/liuzhihang/liuzhihang/issues/new?title=%5BVote%5D+1&amp;body=%E7%9B%B4%E6%8E%A5%E7%82%B9%E5%87%BB%20Submit%20%E5%8D%B3%E5%8F%AF%E4%B8%BA%E3%80%8C01%20Doc%20View%20%E6%96%B0%E7%89%B9%E6%80%A7%E3%80%8D%E6%8A%95%E7%A5%A8%EF%BC%8CGitHub%20Actions%20%E4%BC%9A%E8%87%AA%E5%8A%A8%E8%AE%A1%E7%A5%A8%E5%B9%B6%E5%85%B3%E9%97%AD%E6%AD%A4%20Issue%E3%80%82"><picture><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/01-Doc%20View%20%E6%96%B0%E7%89%B9%E6%80%A7-2F81F7?style=flat&amp;labelColor=F6F8FA"><img src="https://img.shields.io/badge/01-Doc%20View%20%E6%96%B0%E7%89%B9%E6%80%A7-2F81F7?style=flat&amp;labelColor=21262D" alt="投票给 01 Doc View 新特性"></picture></a>
+  <a href="https://github.com/liuzhihang/liuzhihang/issues/new?title=%5BVote%5D+2&amp;body=%E7%9B%B4%E6%8E%A5%E7%82%B9%E5%87%BB%20Submit%20%E5%8D%B3%E5%8F%AF%E4%B8%BA%E3%80%8C02%20OpenSpec%20%E4%B8%8E%E5%A4%9A%20Agent%20%E5%AE%9E%E6%88%98%E3%80%8D%E6%8A%95%E7%A5%A8%EF%BC%8CGitHub%20Actions%20%E4%BC%9A%E8%87%AA%E5%8A%A8%E8%AE%A1%E7%A5%A8%E5%B9%B6%E5%85%B3%E9%97%AD%E6%AD%A4%20Issue%E3%80%82"><picture><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/02-OpenSpec%20%E4%B8%8E%E5%A4%9A%20Agent-2DA44E?style=flat&amp;labelColor=F6F8FA"><img src="https://img.shields.io/badge/02-OpenSpec%20%E4%B8%8E%E5%A4%9A%20Agent-238636?style=flat&amp;labelColor=21262D" alt="投票给 02 OpenSpec 与多 Agent 实战"></picture></a>
+  <a href="https://github.com/liuzhihang/liuzhihang/issues/new?title=%5BVote%5D+3&amp;body=%E7%9B%B4%E6%8E%A5%E7%82%B9%E5%87%BB%20Submit%20%E5%8D%B3%E5%8F%AF%E4%B8%BA%E3%80%8C03%20Java%20%E5%90%8E%E7%AB%AF%E5%AE%9E%E6%88%98%E3%80%8D%E6%8A%95%E7%A5%A8%EF%BC%8CGitHub%20Actions%20%E4%BC%9A%E8%87%AA%E5%8A%A8%E8%AE%A1%E7%A5%A8%E5%B9%B6%E5%85%B3%E9%97%AD%E6%AD%A4%20Issue%E3%80%82"><picture><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/03-Java%20%E5%90%8E%E7%AB%AF%E5%AE%9E%E6%88%98-D97706?style=flat&amp;labelColor=F6F8FA"><img src="https://img.shields.io/badge/03-Java%20%E5%90%8E%E7%AB%AF%E5%AE%9E%E6%88%98-D29922?style=flat&amp;labelColor=21262D" alt="投票给 03 Java 后端实战与踩坑"></picture></a>
+</p>
+
+<details>
+<summary>✍️ 展开访客留言墙（点击留言自动上墙）</summary>
+
+<br>
+
+[➕ 留下你的脚印](https://github.com/liuzhihang/liuzhihang/issues/new?title=%5BGuestbook%5D+Hi&amp;body=%3C!--%20%E5%9C%A8%E4%B8%8B%E6%96%B9%E5%86%99%E4%B8%80%E5%8F%A5%E7%AE%80%E7%9F%AD%E7%95%99%E8%A8%80%EF%BC%8880%20%E5%AD%97%E4%BB%A5%E5%86%85%EF%BC%8C%E4%B8%8D%E5%90%AB%E5%A4%96%E9%93%BE%EF%BC%89%EF%BC%8C%E6%8F%90%E4%BA%A4%E5%90%8E%E5%B0%86%E7%94%B1%20GitHub%20Actions%20%E8%87%AA%E5%8A%A8%E4%B8%8A%E5%A2%99%E5%B9%B6%E5%85%B3%E9%97%AD%20Issue%20--%3E%0A) · 仅保留最新 5 条访客留言
+
+<!-- GUESTBOOK:START -->
+| 访客 | 留言 | 日期 |
+| :--- | :--- | :---: |
+| <img src="https://github.com/liuzhihang.png?size=36" width="20" height="20" alt="@liuzhihang"> [@liuzhihang](https://github.com/liuzhihang) | 欢迎来到我的 GitHub 主页！点上方链接开个 Issue 就能自动上墙或参与投票 👋 | `2026-11-30` |
+<!-- GUESTBOOK:END -->
+
+</details>
+
 ---
 
 <details>
@@ -137,6 +165,7 @@ Java 后端开发者、IntelliJ IDEA 插件作者、开源贡献者。
   <a href="https://www.yuque.com/liuzhihangs"><img src="https://img.shields.io/badge/%E8%AF%AD%E9%9B%80-00B96B?style=flat" alt="语雀"></a>
   <a href="https://www.zhihu.com/people/liuzhihang"><img src="https://img.shields.io/badge/%E7%9F%A5%E4%B9%8E-0066FF?style=flat&amp;logo=zhihu&amp;logoColor=FFFFFF" alt="知乎"></a>
   <a href="https://blog.csdn.net/qq_36535538"><img src="https://img.shields.io/badge/CSDN-FC5531?style=flat" alt="CSDN"></a>
+  <a href="https://leetcode.cn/u/liuzhihang/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat&amp;logo=leetcode&amp;logoColor=FFFFFF" alt="LeetCode"></a>
 </p>
 
 <p align="right">

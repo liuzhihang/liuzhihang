@@ -25,7 +25,9 @@ jobs:
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version: '24'
-      - name: Refresh blog and contribution visuals
+      - name: Refresh blog, metrics, and contribution visuals
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           python3 scripts/refresh_profile.py
           npm ci --ignore-scripts --no-audit --no-fund --prefix scripts
@@ -37,7 +39,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          git add -- README.md assets/profile-skyline-{light,dark}.svg assets/profile-arcade-{light,dark}.svg assets/profile-arcade-still-{light,dark}.svg
+          git add -- README.md assets/profile-metrics-{light,dark}.svg assets/profile-skyline-{light,dark}.svg assets/profile-arcade-{light,dark}.svg assets/profile-arcade-still-{light,dark}.svg
           if git diff --cached --quiet; then exit 0; fi
           git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh public profile data'
           auth=$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)

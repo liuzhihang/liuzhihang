@@ -1,0 +1,69 @@
+name: Interactive profile (Poll & Guestbook)
+
+on:
+  issues:
+    types: [opened]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: profile-interact
+  cancel-in-progress: false
+
+jobs:
+  interact:
+    if: >-
+      github.repository == 'liuzhihang/liuzhihang' &&
+      (github.event_name == 'workflow_dispatch' ||
+       startsWith(github.event.issue.title, '[Vote]') ||
+       startsWith(github.event.issue.title, '[Guestbook]'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          persist-credentials: false
+
+      - name: Process interaction and render assets
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          ISSUE_USER: ${{ github.event.issue.user.login }}
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          ISSUE_BODY: ${{ github.event.issue.body }}
+        run: |
+          if [ "$EVENT_NAME" = "workflow_dispatch" ]; then
+            python3 scripts/interact_profile.py --render-only
+          else
+            python3 scripts/interact_profile.py \
+              --user "$ISSUE_USER" \
+              --title "$ISSUE_TITLE" \
+              --body "$ISSUE_BODY" \
+              --reply-out /tmp/reply.txt
+          fi
+
+      - name: Commit and push updated poll & guestbook
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          git add -- README.md data/community.json assets/profile-poll-light.svg assets/profile-poll-dark.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Update profile poll / guestbook'
+          auth=$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)
+          echo "::add-mask::$auth"
+          git -c "http.extraHeader=AUTHORIZATION: basic $auth" push origin "HEAD:refs/heads/$DEFAULT_BRANCH"
+
+      - name: Reply and close interaction issue
+        if: github.event_name == 'issues'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: |
+          if [ -s /tmp/reply.txt ]; then
+            gh issue comment "$ISSUE_NUMBER" --body-file /tmp/reply.txt
+            gh issue close "$ISSUE_NUMBER" --reason completed
+          fi
