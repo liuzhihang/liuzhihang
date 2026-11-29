@@ -9,7 +9,7 @@ import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA_PATH = ROOT / 'data' / 'community.json'
-VOTE_RE = re.compile(r'^\s*\[vote\]\s*([1-3])\b', re.I)
+VOTE_RE = re.compile(r'^\s*\[vote\]\s*([1-4])\b', re.I)
 
 
 def render_poll_svg(poll, theme):
@@ -18,26 +18,27 @@ def render_poll_svg(poll, theme):
         fg, muted, body = '#F0F6FC', '#8B949E', '#C9D1D9'
         pill_bg, pill_fg = '#1D3045', '#58A6FF'
         track_bg, divider = '#21262D', '#21262D'
-        bar_colors = ['#58A6FF', '#3FB950', '#D29922']
+        bar_colors = ['#58A6FF', '#D97757', '#3FB950', '#A371F7']
     else:
         bg, card_bg, border = '#F6F8FA', '#FFFFFF', '#D0D7DE'
         fg, muted, body = '#1F2328', '#59636E', '#24292F'
         pill_bg, pill_fg = '#DDF4FF', '#0969DA'
         track_bg, divider = '#E6EBF0', '#E6EBF0'
-        bar_colors = ['#0969DA', '#1A7F37', '#BF8700']
+        bar_colors = ['#0969DA', '#C25937', '#1A7F37', '#8250DF']
 
     votes = poll.get('votes', {})
     counts = Counter(votes.values())
     total = sum(counts.values())
-    question = escape(poll.get('question', '话题投票'))
-    options = poll.get('options', [])[:3]
+    question = escape(poll.get('question', 'AI 编程工具投票'))
+    options = poll.get('options', [])[:4]
+    svg_h = 62 + len(options) * 42 + 10
 
-    status_text = f'共 {total} 票 · 点击下方选项即可投票' if total else '等你投出第一票 · 点击下方选项参与'
+    status_text = f'共 {total} 票 · 点击下方按钮即可投票' if total else '等你投出第一票 · 点击下方按钮参与'
 
     parts = [
-        '<svg xmlns="http://www.w3.org/2000/svg" width="880" height="196" viewBox="0 0 880 196" role="img" aria-labelledby="title desc">',
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="880" height="{svg_h}" viewBox="0 0 880 {svg_h}" role="img" aria-labelledby="title desc">',
         f'<title id="title">{question}</title>',
-        '<desc id="desc">通过 GitHub Issues 与 Actions 驱动的实时社区话题投票进度条。</desc>',
+        '<desc id="desc">通过 GitHub Issues 与 Actions 驱动的实时 AI 编程工具投票进度条。</desc>',
         '<style>',
         f'  text {{font-family:system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;fill:{fg}}}',
         f'  .mono {{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}}',
@@ -45,7 +46,7 @@ def render_poll_svg(poll, theme):
         f'  .body {{fill:{body}}}',
         f'  .pill {{fill:{pill_fg}}}',
         '</style>',
-        f'<rect x=".5" y=".5" width="879" height="195" rx="12" fill="{bg}" stroke="{border}"/>',
+        f'<rect x=".5" y=".5" width="879" height="{svg_h - 1}" rx="12" fill="{bg}" stroke="{border}"/>',
         f'<rect x="20" y="16" width="118" height="22" rx="11" fill="{pill_bg}"/>',
         '<text class="mono pill" x="79" y="30.5" text-anchor="middle" font-size="10.5" font-weight="600" letter-spacing=".5">INTERACTIVE POLL</text>',
         f'<text x="150" y="31.5" font-size="14.5" font-weight="700">{question}</text>',

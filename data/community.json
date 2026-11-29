@@ -1,21 +1,26 @@
 {
   "poll": {
-    "question": "下一篇专栏 / 开源更新，你更想看什么？",
+    "question": "你现在主力用哪个 AI 编程工具？",
     "options": [
       {
         "id": "1",
-        "title": "Doc View 新特性",
-        "detail": "HTTP Client / OpenAPI 导出增强"
+        "title": "Codex",
+        "detail": "OpenAI 终端与云端编码 Agent"
       },
       {
         "id": "2",
-        "title": "OpenSpec 与多 Agent 实战",
-        "detail": "从需求提案到自动交付拆解"
+        "title": "Claude Code",
+        "detail": "Anthropic 终端原生协作体验"
       },
       {
         "id": "3",
-        "title": "Java 后端实战与踩坑",
-        "detail": "Spring 源码 / 线上排障笔记"
+        "title": "Antigravity",
+        "detail": "Google Agentic IDE 与多智能体工作台"
+      },
+      {
+        "id": "4",
+        "title": "Cursor",
+        "detail": "AI Native 编辑器与流畅补全"
       }
     ],
     "votes": {}
