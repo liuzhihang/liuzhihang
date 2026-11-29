@@ -1,6 +1,5 @@
-"""Render community poll SVGs and handle GitHub Issue-driven votes & guestbook entries."""
+"""Render community poll SVGs and handle GitHub Issue-driven votes."""
 from collections import Counter
-from datetime import datetime, timedelta, timezone
 from html import escape
 from pathlib import Path
 import argparse
@@ -10,27 +9,7 @@ import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA_PATH = ROOT / 'data' / 'community.json'
-GB_START, GB_END = '<!-- GUESTBOOK:START -->', '<!-- GUESTBOOK:END -->'
-MAX_GUESTBOOK = 5
-MAX_MESSAGE_LEN = 80
-TZ_CN = timezone(timedelta(hours=8))
-
 VOTE_RE = re.compile(r'^\s*\[vote\]\s*([1-3])\b', re.I)
-GUESTBOOK_RE = re.compile(r'^\s*\[guestbook\]\s*(.*)$', re.I)
-URL_RE = re.compile(r'https?://|www\.|\[[^\]]+\]\([^)]+\)', re.I)
-
-
-def sanitize_message(raw):
-    """Strip unsafe markup/links and clamp length for safe README rendering."""
-    text = ' '.join((raw or '').replace('\r', ' ').replace('\n', ' ').split())
-    if not text or URL_RE.search(text):
-        return ''
-    text = re.sub(r'[<>`|\\]', '', text)
-    text = re.sub(r'([\[\]*_~])', r'\\\1', text)
-    text = text.strip()
-    if len(text) > MAX_MESSAGE_LEN:
-        text = text[:MAX_MESSAGE_LEN - 1].rstrip() + '…'
-    return text
 
 
 def render_poll_svg(poll, theme):
@@ -102,70 +81,34 @@ def render_poll_svg(poll, theme):
     return svg
 
 
-def render_guestbook_table(entries):
-    lines = ['| 访客 | 留言 | 日期 |', '| :--- | :--- | :---: |']
-    for item in entries[:MAX_GUESTBOOK]:
-        user = re.sub(r'[^A-Za-z0-9-]', '', item.get('user', ''))
-        if not user:
-            continue
-        avatar = f'<img src="https://github.com/{user}.png?size=36" width="20" height="20" alt="@{user}">'
-        msg = item.get('message', '')
-        dt = item.get('date', '')
-        lines.append(f'| {avatar} [@{user}](https://github.com/{user}) | {msg} | `{dt}` |')
-    return '\n'.join(lines)
-
-
 def sync_outputs(data, root=ROOT):
     for theme in ('light', 'dark'):
         svg = render_poll_svg(data['poll'], theme)
         (root / 'assets' / f'profile-poll-{theme}.svg').write_text(svg)
 
-    readme_path = root / 'README.md'
-    if readme_path.exists():
-        readme = readme_path.read_text()
-        if readme.count(GB_START) == 1 and readme.count(GB_END) == 1 and readme.index(GB_START) < readme.index(GB_END):
-            a = readme.index(GB_START) + len(GB_START)
-            b = readme.index(GB_END)
-            table = render_guestbook_table(data.get('guestbook', []))
-            readme_path.write_text(readme[:a] + '\n' + table + '\n' + readme[b:])
 
-
-def handle_issue(data, user, title, body):
-    """Process one GitHub Issue event. Returns (changed, reply_message)."""
+def handle_issue(data, user, title):
+    """Process one GitHub Issue vote event. Returns (changed, reply_message)."""
     user = re.sub(r'[^A-Za-z0-9-]', '', user or '')
     if not user:
         return False, ''
 
     vm = VOTE_RE.match(title or '')
-    if vm:
-        choice = vm.group(1)
-        valid_ids = {str(o['id']) for o in data['poll']['options']}
-        if choice not in valid_ids:
-            return False, '未识别的投票选项，请使用主页上的投票链接。'
-        prev = data['poll']['votes'].get(user)
-        data['poll']['votes'][user] = choice
-        opt_title = next(o['title'] for o in data['poll']['options'] if str(o['id']) == choice)
-        if prev == choice:
-            return False, f'感谢 @{user}！你之前已经投给 **0{choice} · {opt_title}**，主页数据保持最新。'
-        action = '更新投票为' if prev else '已记录你的投票：'
-        return True, f'感谢 @{user}！{action} **0{choice} · {opt_title}**，主页投票进度条已自动刷新 ✅'
+    if not vm:
+        return False, ''
 
-    gm = GUESTBOOK_RE.match(title or '')
-    if gm:
-        candidate = (body or '').strip()
-        # Ignore untouched template hint lines starting with <!-- or >
-        lines = [ln for ln in candidate.splitlines() if ln.strip() and not ln.strip().startswith(('<!--', '>'))]
-        raw_msg = ' '.join(lines).strip() or gm.group(1).strip()
-        msg = sanitize_message(raw_msg)
-        if not msg:
-            return False, f'@{user} 留言为空或包含外链，请直接写一句纯文字（80 字以内）后再试试。'
-        today = datetime.now(TZ_CN).strftime('%Y-%m-%d')
-        entries = [e for e in data.get('guestbook', []) if e.get('user') != user]
-        entries.insert(0, {'user': user, 'message': msg, 'date': today})
-        data['guestbook'] = entries[:MAX_GUESTBOOK]
-        return True, f'感谢 @{user} 留下脚印！你的留言已自动更新到主页留言墙 ✅'
+    choice = vm.group(1)
+    valid_ids = {str(o['id']) for o in data['poll']['options']}
+    if choice not in valid_ids:
+        return False, '未识别的投票选项，请使用主页上的投票链接。'
 
-    return False, ''
+    prev = data['poll']['votes'].get(user)
+    data['poll']['votes'][user] = choice
+    opt_title = next(o['title'] for o in data['poll']['options'] if str(o['id']) == choice)
+    if prev == choice:
+        return False, f'感谢 @{user}！你之前已经投给 **0{choice} · {opt_title}**，主页数据保持最新。'
+    action = '更新投票为' if prev else '已记录你的投票：'
+    return True, f'感谢 @{user}！{action} **0{choice} · {opt_title}**，主页投票进度条已自动刷新 ✅'
 
 
 def main():
@@ -175,7 +118,6 @@ def main():
     cli.add_argument('--render-only', action='store_true')
     cli.add_argument('--user', default='')
     cli.add_argument('--title', default='')
-    cli.add_argument('--body', default='')
     cli.add_argument('--reply-out', type=Path)
     args = cli.parse_args()
 
@@ -183,7 +125,7 @@ def main():
     changed = False
     reply = ''
     if not args.render_only:
-        changed, reply = handle_issue(data, args.user, args.title, args.body)
+        changed, reply = handle_issue(data, args.user, args.title)
         if changed:
             args.data.write_text(json.dumps(data, ensure_ascii=False, indent=2) + '\n')
     sync_outputs(data, args.root)

@@ -19,12 +19,5 @@
       }
     ],
     "votes": {}
-  },
-  "guestbook": [
-    {
-      "user": "liuzhihang",
-      "message": "欢迎来到我的 GitHub 主页！点上方链接开个 Issue 就能自动上墙或参与投票 👋",
-      "date": "2026-11-30"
-    }
-  ]
+  }
 }

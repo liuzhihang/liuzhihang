@@ -118,7 +118,7 @@ Java 后端开发者、IntelliJ IDEA 插件作者、开源贡献者。
   <img src="./assets/profile-arcade-dark.svg" width="100%" alt="像素吃豆人在 GitHub 公开贡献日历上与螃蟹、鲸鱼、Mino Dot 和小飞船追逐">
 </picture>
 
-## 🧭 互动与留言
+## 🗳️ 话题投票
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="./assets/profile-poll-light.svg">
@@ -130,21 +130,6 @@ Java 后端开发者、IntelliJ IDEA 插件作者、开源贡献者。
   <a href="https://github.com/liuzhihang/liuzhihang/issues/new?title=%5BVote%5D+2&amp;body=%E7%9B%B4%E6%8E%A5%E7%82%B9%E5%87%BB%20Submit%20%E5%8D%B3%E5%8F%AF%E4%B8%BA%E3%80%8C02%20OpenSpec%20%E4%B8%8E%E5%A4%9A%20Agent%20%E5%AE%9E%E6%88%98%E3%80%8D%E6%8A%95%E7%A5%A8%EF%BC%8CGitHub%20Actions%20%E4%BC%9A%E8%87%AA%E5%8A%A8%E8%AE%A1%E7%A5%A8%E5%B9%B6%E5%85%B3%E9%97%AD%E6%AD%A4%20Issue%E3%80%82"><picture><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/02-OpenSpec%20%E4%B8%8E%E5%A4%9A%20Agent-2DA44E?style=flat&amp;labelColor=F6F8FA"><img src="https://img.shields.io/badge/02-OpenSpec%20%E4%B8%8E%E5%A4%9A%20Agent-238636?style=flat&amp;labelColor=21262D" alt="投票给 02 OpenSpec 与多 Agent 实战"></picture></a>
   <a href="https://github.com/liuzhihang/liuzhihang/issues/new?title=%5BVote%5D+3&amp;body=%E7%9B%B4%E6%8E%A5%E7%82%B9%E5%87%BB%20Submit%20%E5%8D%B3%E5%8F%AF%E4%B8%BA%E3%80%8C03%20Java%20%E5%90%8E%E7%AB%AF%E5%AE%9E%E6%88%98%E3%80%8D%E6%8A%95%E7%A5%A8%EF%BC%8CGitHub%20Actions%20%E4%BC%9A%E8%87%AA%E5%8A%A8%E8%AE%A1%E7%A5%A8%E5%B9%B6%E5%85%B3%E9%97%AD%E6%AD%A4%20Issue%E3%80%82"><picture><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/03-Java%20%E5%90%8E%E7%AB%AF%E5%AE%9E%E6%88%98-D97706?style=flat&amp;labelColor=F6F8FA"><img src="https://img.shields.io/badge/03-Java%20%E5%90%8E%E7%AB%AF%E5%AE%9E%E6%88%98-D29922?style=flat&amp;labelColor=21262D" alt="投票给 03 Java 后端实战与踩坑"></picture></a>
 </p>
-
-<details>
-<summary>✍️ 展开访客留言墙（点击留言自动上墙）</summary>
-
-<br>
-
-[➕ 留下你的脚印](https://github.com/liuzhihang/liuzhihang/issues/new?title=%5BGuestbook%5D+Hi&amp;body=%3C!--%20%E5%9C%A8%E4%B8%8B%E6%96%B9%E5%86%99%E4%B8%80%E5%8F%A5%E7%AE%80%E7%9F%AD%E7%95%99%E8%A8%80%EF%BC%8880%20%E5%AD%97%E4%BB%A5%E5%86%85%EF%BC%8C%E4%B8%8D%E5%90%AB%E5%A4%96%E9%93%BE%EF%BC%89%EF%BC%8C%E6%8F%90%E4%BA%A4%E5%90%8E%E5%B0%86%E7%94%B1%20GitHub%20Actions%20%E8%87%AA%E5%8A%A8%E4%B8%8A%E5%A2%99%E5%B9%B6%E5%85%B3%E9%97%AD%20Issue%20--%3E%0A) · 仅保留最新 5 条访客留言
-
-<!-- GUESTBOOK:START -->
-| 访客 | 留言 | 日期 |
-| :--- | :--- | :---: |
-| <img src="https://github.com/liuzhihang.png?size=36" width="20" height="20" alt="@liuzhihang"> [@liuzhihang](https://github.com/liuzhihang) | 欢迎来到我的 GitHub 主页！点上方链接开个 Issue 就能自动上墙或参与投票 👋 | `2026-11-30` |
-<!-- GUESTBOOK:END -->
-
-</details>
 
 ---
 
