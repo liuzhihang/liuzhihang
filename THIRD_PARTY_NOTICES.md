@@ -1,10 +1,8 @@
 # Third-party artwork
 
-- AI brand icons: [Lobe Icons](https://github.com/lobehub/lobe-icons), sourced from [`@lobehub/icons-static-svg@1.106.0`](https://unpkg.com/@lobehub/icons-static-svg@1.106.0/package.json). Resized and placed in themed tiles. The OpenSpec and Multica tiles use original illustrative symbols, not official marks.
+- AI brand icons in `assets/tech-stack-{light,dark}.svg`: [Lobe Icons](https://github.com/lobehub/lobe-icons), sourced from [`@lobehub/icons-static-svg@1.106.0`](https://unpkg.com/@lobehub/icons-static-svg@1.106.0/package.json). Resized and placed in dual-theme tech-stack cards. The OpenSpec and Multica marks use original illustrative symbols, not official marks.
 - Plugin icons: [Doc View](https://github.com/liuzhihang/doc-view/blob/38bc93b95be355d6434b71f1160edfb149c87ee9/src/main/resources/META-INF/pluginIcon.svg) and [Toolkit](https://github.com/liuzhihang/toolkit/blob/df209000694888e03f91be246a3219e20b25ff03/src/main/resources/META-INF/pluginIcon.svg), MIT, copyright (c) 2019 liuzhihang. The Toolkit mark is recolored.
 - Doc View demo still: from the historical API documentation generation demo linked in the [Doc View README](https://github.com/liuzhihang/doc-view/blob/38bc93b95be355d6434b71f1160edfb149c87ee9/README.md).
-
-- Yuque badge mark: monochrome silhouette derived from the favicon served by [Yuque](https://www.yuque.com/).
 
 ## MIT License
 

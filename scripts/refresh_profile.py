@@ -62,10 +62,10 @@ class Calendar(HTMLParser):
 
 def skyline(d, theme):
     days = sorted(d)
-    bg, fg, muted, grid, c = (
-        ('#F6F8FA', '#1F2328', '#59636E', '#E6EBF0', ['#E6EBF0','#C8E2F5','#9CCCEB','#61AFEF','#257AA9'])
+    bg, fg, muted, grid, border, c = (
+        ('#F6F8FA', '#1F2328', '#59636E', '#E6EBF0', '#D0D7DE', ['#E6EBF0','#C8E2F5','#9CCCEB','#61AFEF','#257AA9'])
         if theme == 'light' else
-        ('#161B22', '#E6EDF3', '#8B949E', '#21262D', ['#21262D','#26415C','#315A7F','#427CAC','#58A6FF'])
+        ('#161B22', '#E6EDF3', '#8B949E', '#21262D', '#30363D', ['#21262D','#26415C','#315A7F','#427CAC','#58A6FF'])
     )
     def shade(color, fraction):
         values = (int(color[i:i+2], 16) for i in (1,3,5))
@@ -74,7 +74,7 @@ def skyline(d, theme):
         x,y = i//7+dx, i%7+dy
         return f'{80+x*14-y*7.8:.1f},{107+x*1.25+y*5.5-h:.1f}'
     el = [f'<svg xmlns="http://www.w3.org/2000/svg" width="880" height="229" viewBox="0 0 880 229" role="img" aria-label="Public GitHub contributions">',
-          f'<rect width="880" height="229" rx="12" fill="{bg}"/>',
+          f'<rect x=".5" y=".5" width="879" height="228" rx="12" fill="{bg}" stroke="{border}"/>',
           f'<text x="30" y="41" font-family="monospace" font-size="18" font-weight="700" fill="{fg}">CONTRIBUTION SKYLINE</text>',
           f'<text x="30" y="63" font-family="monospace" font-size="12" fill="{muted}">PUBLIC GITHUB ACTIVITY / {days[0]} TO {days[-1]}</text>']
     indices = [(day-days[0]).days for day in days]
@@ -175,6 +175,38 @@ def freeze_arcade_opening(source):
     return static
 
 
+def frame_arcade_canvas(source, theme):
+    """Match the profile card frame (padded rounded corners + subtle 1px border) idempotently."""
+    bg, border = ('#F6F8FA', '#D0D7DE') if theme == 'light' else ('#161B22', '#30363D')
+    m = re.search(r'<svg\b[^>]*\bwidth="(\d+(?:\.\d+)?)"[^>]*\bheight="(\d+(?:\.\d+)?)"', source)
+    if not m:
+        return source
+    w, h = float(m.group(1)), float(m.group(2))
+    # Restore natural content bounds if already padded in a previous pass.
+    vm = re.search(r'\bviewBox="(-?\d+(?:\.\d+)?)\s+(-?\d+(?:\.\d+)?)\s+(\d+(?:\.\d+)?)\s+(\d+(?:\.\d+)?)"', source)
+    if vm and float(vm.group(1)) < 0:
+        px, py = -float(vm.group(1)), -float(vm.group(2))
+        cw, ch = float(vm.group(3)) - 2 * px, float(vm.group(4)) - 2 * py
+    else:
+        px, py, cw, ch = 12.0, 10.0, w, h
+    tw, th = cw + 2 * px, ch + 2 * py
+    source = re.sub(
+        r'<svg\b[^>]*>',
+        f'<svg width="{tw:.0f}" height="{th:.0f}" viewBox="{-px:.0f} {-py:.0f} {tw:.0f} {th:.0f}" xmlns="http://www.w3.org/2000/svg">',
+        source,
+        count=1,
+    )
+    source = re.sub(r'<rect\b[^>]*data-frame="bg"[^>]*/?>', '', source)
+    source = re.sub(r'<rect\b[^>]*data-frame="border"[^>]*/?>', '', source)
+    bg_rect = f'<rect data-frame="bg" x="{-px + 0.7:.1f}" y="{-py + 0.7:.1f}" width="{tw - 1.4:.1f}" height="{th - 1.4:.1f}" rx="16" fill="{bg}"/>'
+    source, count = re.subn(r'<rect width="100%" height="100%" fill="[^"]+"/>', bg_rect, source, count=1)
+    if count == 0:
+        source = re.sub(r'(</metadata>)', rf'\1{bg_rect}', source, count=1)
+    border_rect = f'<rect data-frame="border" x="{-px + 0.7:.1f}" y="{-py + 0.7:.1f}" width="{tw - 1.4:.1f}" height="{th - 1.4:.1f}" rx="16" fill="none" stroke="{border}" stroke-width="1.4"/>'
+    source = source.replace('</svg>', f'{border_rect}</svg>', 1)
+    return source
+
+
 def arcade_fallbacks(output):
     for theme in ('light','dark'):
         source = (output/'assets'/f'profile-arcade-{theme}.svg').read_text()
@@ -193,6 +225,7 @@ def arcade_fallbacks(output):
                         '<desc>Generated with pacman-contribution-graph</desc>', source)
         source = re.sub(r'<generatedOn>[^<]+</generatedOn>', '', source)
         source = dress_arcade_pets(source)
+        source = frame_arcade_canvas(source, theme)
         static = freeze_arcade_opening(source)
         (output/'assets'/f'profile-arcade-{theme}.svg').write_text(source)
         (output/'assets'/f'profile-arcade-still-{theme}.svg').write_text(static)

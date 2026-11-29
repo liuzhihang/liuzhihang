@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="144" viewBox="0 0 880 144" role="img" aria-labelledby="title desc">
+<title id="title">精选文章 · SDD 研发框架：我更推荐 OpenSpec</title>
+<desc id="desc">Spec-Driven Development 实战总结：人审提案、按规约实现、人验结果、验收通过再归档。</desc>
+<style>
+  text {font-family:system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;fill:#F0F6FC}
+  .mono {font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
+  .muted {fill:#8B949E}
+  .body {fill:#C9D1D9}
+  .accent {fill:#58A6FF}
+  .ok {fill:#7EE787}
+</style>
+<rect x=".5" y=".5" width="879" height="143" rx="12" fill="#161B22" stroke="#30363D"/>
+<rect x="28" y="22" width="106" height="22" rx="11" fill="#1D3045"/>
+<text class="mono accent" x="81" y="36.5" text-anchor="middle" font-size="10.5" font-weight="600" letter-spacing=".5">FEATURED POST</text>
+<text class="mono muted" x="146" y="36.5" font-size="11" letter-spacing=".8">SPEC-DRIVEN DEVELOPMENT</text>
+<text x="28" y="80" font-size="25" font-weight="700" letter-spacing="-.3">SDD 研发框架：我更推荐 OpenSpec</text>
+<text class="muted" x="28" y="112" font-size="13.5">人审提案 · 人验结果 · 验收通过再归档，让 AI 按规约稳定交付</text>
+<rect x="594" y="20" width="258" height="104" rx="10" fill="#0D1117" stroke="#30363D"/>
+<circle cx="610" cy="36" r="3.2" fill="#7EE787"/>
+<text class="mono muted" x="620" y="39.5" font-size="11">openspec/proposal.md</text>
+<text class="accent" x="838" y="39.5" text-anchor="end" font-size="11.5" font-weight="600">阅读全文 →</text>
+<path d="M606 50H840" stroke="#21262D"/>
+<text class="mono ok" x="608" y="70" font-size="11.5">✓</text>
+<text class="body" x="624" y="70" font-size="12">人审提案 · 编码前对齐边界</text>
+<text class="mono ok" x="608" y="91" font-size="11.5">✓</text>
+<text class="body" x="624" y="91" font-size="12">规约驱动 · 变更清晰可追踪</text>
+<text class="mono ok" x="608" y="112" font-size="11.5">✓</text>
+<text class="body" x="624" y="112" font-size="12">人验结果 · 通过后归档沉淀</text>
+</svg>
