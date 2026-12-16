@@ -77,11 +77,11 @@ Java 后端开发者、IntelliJ IDEA 插件作者、开源贡献者。
 **最新发布**
 
 <!-- BLOG-POST-LIST:START -->
-- `2026-11-30` · [用 DeepMind 工程师的思路配 Antigravity](https://liuzhihang.com/posts/antigravity-config-guide/)
-- `2026-11-27` · [OpenSpec 2.2 新增统一入口](https://liuzhihang.com/posts/openspec-v2-2-0/)
-- `2026-11-26` · [从 AI 写代码到 AI 交付：Anthropic 的研发手册](https://liuzhihang.com/posts/ai-native-sdlc-delivery/)
-- `2026-11-21` · [出了事故，就该禁止 AI 写代码吗？](https://liuzhihang.com/posts/ai-coding-incident-checks/)
-- `2026-11-19` · [GPT-6.2 发布：AGENTS.md 该留什么？](https://liuzhihang.com/posts/gpt-6-2-agents-md/)
+- `2026-12-12` · [GPT-6.3 Astra 发布，先更新你的 AGENTS.md](https://liuzhihang.com/posts/gpt-6-3-astra-agents-md/)
+- `2026-12-12` · [什么时候用 GPT-6.3 Astra 的持续模式？](https://liuzhihang.com/posts/gpt-6-3-astra-persistent-mode/)
+- `2026-12-12` · [GPT-6.3 Astra 来了，额度涨到3倍](https://liuzhihang.com/posts/gpt-6-3-astra-update/)
+- `2026-12-10` · [哪些 Harness 设计可能拖累 Agent？](https://liuzhihang.com/posts/anthropic-agent-harnesses/)
+- `2026-12-09` · [ChatGPT Dots 可以有自己的邮箱了！](https://liuzhihang.com/posts/dotmail/)
 <!-- BLOG-POST-LIST:END -->
 
 ## 🧰 常用工具
