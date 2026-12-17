@@ -77,11 +77,11 @@ Java 后端开发者、IntelliJ IDEA 插件作者、开源贡献者。
 **最新发布**
 
 <!-- BLOG-POST-LIST:START -->
+- `2026-12-16` · [Codex 史诗级更新，支持自定义模型供应商了](https://liuzhihang.com/posts/codex-provider-switch/)
 - `2026-12-12` · [GPT-6.3 Astra 发布，先更新你的 AGENTS.md](https://liuzhihang.com/posts/gpt-6-3-astra-agents-md/)
 - `2026-12-12` · [什么时候用 GPT-6.3 Astra 的持续模式？](https://liuzhihang.com/posts/gpt-6-3-astra-persistent-mode/)
 - `2026-12-12` · [GPT-6.3 Astra 来了，额度涨到3倍](https://liuzhihang.com/posts/gpt-6-3-astra-update/)
 - `2026-12-10` · [哪些 Harness 设计可能拖累 Agent？](https://liuzhihang.com/posts/anthropic-agent-harnesses/)
-- `2026-12-09` · [ChatGPT Dots 可以有自己的邮箱了！](https://liuzhihang.com/posts/dotmail/)
 <!-- BLOG-POST-LIST:END -->
 
 ## 🧰 常用工具
