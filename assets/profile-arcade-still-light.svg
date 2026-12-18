@@ -1,8 +1,8 @@
 <svg width="1190" height="204" viewBox="-12 -10 1190 204" xmlns="http://www.w3.org/2000/svg"><desc>Generated with pacman-contribution-graph</desc><metadata>
 		<info>
-			<frames>490</frames>
+			<frames>498</frames>
 			<frameRate>5</frameRate>
-			<durationMs>98000</durationMs>
+			<durationMs>99600</durationMs>
 			
 		</info>
 	</metadata><rect data-frame="bg" x="-11.3" y="-9.3" width="1188.6" height="202.6" rx="16" fill="#F6F8FA"/><defs>
@@ -84,9 +84,9 @@
 			</use></g><g id="ghost1" transform="translate(550,81)">
 			<use href="#ghost-inky-up" width="20" height="20" visibility="hidden">
 				
-			</use><use href="#ghost-inky-down" width="20" height="20" visibility="visible">
+			</use><use href="#ghost-inky-down" width="20" height="20" visibility="hidden">
 				
-			</use><use href="#ghost-inky-left" width="20" height="20" visibility="hidden">
+			</use><use href="#ghost-inky-left" width="20" height="20" visibility="visible">
 				
 			</use><use href="#ghost-inky-right" width="20" height="20" visibility="hidden">
 				
@@ -103,15 +103,9 @@
 				
 			</use><use href="#ghost-pinky-down" width="20" height="20" visibility="hidden">
 				
-			</use><use href="#ghost-pinky-left" width="20" height="20" visibility="visible">
+			</use><use href="#ghost-pinky-left" width="20" height="20" visibility="hidden">
 				
-			</use><use href="#ghost-pinky-right" width="20" height="20" visibility="hidden">
-				
-			</use><use href="#ghost-eyes-up" width="20" height="20" visibility="hidden">
-				
-			</use><use href="#ghost-eyes-down" width="20" height="20" visibility="hidden">
-				
-			</use><use href="#ghost-eyes-left" width="20" height="20" visibility="hidden">
+			</use><use href="#ghost-pinky-right" width="20" height="20" visibility="visible">
 				
 			</use><use href="#ghost-scared" width="20" height="20" visibility="hidden">
 				
@@ -120,9 +114,9 @@
 				
 			</use><use href="#ghost-clyde-down" width="20" height="20" visibility="hidden">
 				
-			</use><use href="#ghost-clyde-left" width="20" height="20" visibility="visible">
+			</use><use href="#ghost-clyde-left" width="20" height="20" visibility="hidden">
 				
-			</use><use href="#ghost-clyde-right" width="20" height="20" visibility="hidden">
+			</use><use href="#ghost-clyde-right" width="20" height="20" visibility="visible">
 				
 			</use><use href="#ghost-scared" width="20" height="20" visibility="hidden">
 				
