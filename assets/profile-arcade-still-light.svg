@@ -1,8 +1,8 @@
 <svg width="1190" height="204" viewBox="-12 -10 1190 204" xmlns="http://www.w3.org/2000/svg"><desc>Generated with pacman-contribution-graph</desc><metadata>
 		<info>
-			<frames>544</frames>
+			<frames>319</frames>
 			<frameRate>5</frameRate>
-			<durationMs>108800</durationMs>
+			<durationMs>63800</durationMs>
 			
 		</info>
 	</metadata><rect data-frame="bg" x="-11.3" y="-9.3" width="1188.6" height="202.6" rx="16" fill="#F6F8FA"/><defs>
@@ -67,20 +67,36 @@
 	</path><g id="ghost0" transform="translate(572,37)">
 			<use href="#ghost-blinky-up" width="20" height="20" visibility="hidden">
 				
-			</use><use href="#ghost-blinky-down" width="20" height="20" visibility="hidden">
+			</use><use href="#ghost-blinky-down" width="20" height="20" visibility="visible">
 				
-			</use><use href="#ghost-blinky-left" width="20" height="20" visibility="visible">
+			</use><use href="#ghost-blinky-left" width="20" height="20" visibility="hidden">
 				
 			</use><use href="#ghost-blinky-right" width="20" height="20" visibility="hidden">
+				
+			</use><use href="#ghost-eyes-up" width="20" height="20" visibility="hidden">
+				
+			</use><use href="#ghost-eyes-down" width="20" height="20" visibility="hidden">
+				
+			</use><use href="#ghost-eyes-left" width="20" height="20" visibility="hidden">
+				
+			</use><use href="#ghost-scared" width="20" height="20" visibility="hidden">
 				
 			</use></g><g id="ghost1" transform="translate(550,81)">
 			<use href="#ghost-inky-up" width="20" height="20" visibility="hidden">
 				
 			</use><use href="#ghost-inky-down" width="20" height="20" visibility="hidden">
 				
-			</use><use href="#ghost-inky-left" width="20" height="20" visibility="visible">
+			</use><use href="#ghost-inky-left" width="20" height="20" visibility="hidden">
 				
-			</use><use href="#ghost-inky-right" width="20" height="20" visibility="hidden">
+			</use><use href="#ghost-inky-right" width="20" height="20" visibility="visible">
+				
+			</use><use href="#ghost-eyes-up" width="20" height="20" visibility="hidden">
+				
+			</use><use href="#ghost-eyes-down" width="20" height="20" visibility="hidden">
+				
+			</use><use href="#ghost-eyes-left" width="20" height="20" visibility="hidden">
+				
+			</use><use href="#ghost-scared" width="20" height="20" visibility="hidden">
 				
 			</use></g><g id="ghost2" transform="translate(572,81)">
 			<use href="#ghost-pinky-up" width="20" height="20" visibility="hidden">
@@ -91,6 +107,8 @@
 				
 			</use><use href="#ghost-pinky-right" width="20" height="20" visibility="hidden">
 				
+			</use><use href="#ghost-scared" width="20" height="20" visibility="hidden">
+				
 			</use></g><g id="ghost3" transform="translate(594,81)">
 			<use href="#ghost-clyde-up" width="20" height="20" visibility="hidden">
 				
@@ -99,5 +117,11 @@
 			</use><use href="#ghost-clyde-left" width="20" height="20" visibility="visible">
 				
 			</use><use href="#ghost-clyde-right" width="20" height="20" visibility="hidden">
+				
+			</use><use href="#ghost-eyes-down" width="20" height="20" visibility="hidden">
+				
+			</use><use href="#ghost-eyes-left" width="20" height="20" visibility="hidden">
+				
+			</use><use href="#ghost-scared" width="20" height="20" visibility="hidden">
 				
 			</use></g><rect data-frame="border" x="-11.3" y="-9.3" width="1188.6" height="202.6" rx="16" fill="none" stroke="#D0D7DE" stroke-width="1.4"/></svg>
