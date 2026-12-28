@@ -22,26 +22,34 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
         with:
           persist-credentials: false
+      - name: Refresh blog, metrics, and skyline
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/refresh_profile.py
+      - name: Publish core profile
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          bash scripts/publish_profile.sh 'Refresh public profile data' \
+            README.md assets/profile-metrics-{light,dark}.svg assets/profile-skyline-{light,dark}.svg
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        id: arcade_node
+        continue-on-error: true
         with:
           node-version: '24'
-      - name: Refresh blog, metrics, and contribution visuals
+      - name: Refresh arcade visuals
+        id: arcade
+        if: steps.arcade_node.outcome == 'success'
+        continue-on-error: true
+        timeout-minutes: 3
+        run: bash scripts/refresh_arcade.sh
+      - name: Publish arcade visuals
+        if: steps.arcade.outcome == 'success'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          python3 scripts/refresh_profile.py
-          npm ci --ignore-scripts --no-audit --no-fund --prefix scripts
-          cli=./scripts/node_modules/.bin/pacman-contribution-graph
-          "$cli" --platform github --username liuzhihang --game pacman --gameTheme github --output assets/profile-arcade-light.svg
-          "$cli" --platform github --username liuzhihang --game pacman --gameTheme github-dark --output assets/profile-arcade-dark.svg
-          python3 scripts/refresh_profile.py --arcade-fallbacks
-      - name: Commit and push if data changed
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          git add -- README.md assets/profile-metrics-{light,dark}.svg assets/profile-skyline-{light,dark}.svg assets/profile-arcade-{light,dark}.svg assets/profile-arcade-still-{light,dark}.svg
-          if git diff --cached --quiet; then exit 0; fi
-          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh public profile data'
-          auth=$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)
-          echo "::add-mask::$auth"
-          git -c "http.extraHeader=AUTHORIZATION: basic $auth" push origin "HEAD:$GITHUB_REF"
+          bash scripts/publish_profile.sh 'Refresh arcade visuals' \
+            assets/profile-arcade-{light,dark}.svg assets/profile-arcade-still-{light,dark}.svg
+      - name: Report retained arcade visuals
+        if: steps.arcade_node.outcome == 'failure' || steps.arcade.outcome == 'failure'
+        run: echo "::warning::Arcade refresh failed; retained the previous four SVGs. Core profile was published independently."
